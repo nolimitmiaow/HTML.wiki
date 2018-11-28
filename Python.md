@@ -15,7 +15,7 @@ print 3 ** 5.5
 ~~~
 
 - python取余的操作符' % ':
-~~~
+~~~python
 
 print 7 % 2
 
