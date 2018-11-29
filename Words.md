@@ -35,7 +35,7 @@
 - 另存为（Save As)
 
 
-# 基本词汇
+# Basic Words
 
 - 回车键（enter）(return）
 - 
