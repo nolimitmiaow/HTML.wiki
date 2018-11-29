@@ -33,6 +33,7 @@
 - 文件（File）
 - 未命名（Untitled）
 - 另存为（Save As)
+- 索引（Index）
 
 
 # Basic Words
