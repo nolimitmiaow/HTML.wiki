@@ -1,4 +1,4 @@
-# 词汇
+# Words
 
 - 编程（programming）
 - 操作符（operand）
@@ -13,7 +13,7 @@
 - 比特（bit）
 
 
-# 术语
+# Nomenclature
 
 - 指令（instruction）
 - 执行（executing）
