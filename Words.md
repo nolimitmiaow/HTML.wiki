@@ -40,6 +40,7 @@
 
 - 回车键（enter）(return）
 - glossary和vocabulary
+- 我优先建立了完整和正确的术语表和索引。I have made it a priority to have a complete and accurate glossary and index.
 
 
 # Hello World Words
