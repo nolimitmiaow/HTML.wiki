@@ -39,7 +39,7 @@
 # Basic Words
 
 - 回车键（enter）(return）
-- 
+- glossary和vocabulary
 
 
 # Hello World Words
